@@ -151,3 +151,15 @@ function notify_done() {
     echo "$msg"
     return $rc
 }
+
+# Forward local ports to the same ports on devbox. Runs until Ctrl-C.
+# Usage: tunnel [PORT...]   (default: 8002 8004)
+function tunnel() {
+    local port args=()
+    [ $# -eq 0 ] && set -- 8002 8004
+    for port in "$@"; do
+        args+=(-L "$port:127.0.0.1:$port")
+    done
+    echo "devbox tunnel: localhost ports $* (Ctrl-C to stop)"
+    ssh -N -o ExitOnForwardFailure=yes "${args[@]}" ddahan@devbox
+}

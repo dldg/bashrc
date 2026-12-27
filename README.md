@@ -9,7 +9,7 @@ Bash configuration shared by Linux (Ubuntu) and macOS.
 | `bash_options.sh` | `shopt`, history, completion |
 | `bash_prompt.sh` | Two-line prompt: exit code, time, user:dir, git branch, venv |
 | `bash_aliases.sh` | Navigation, listing, git, disk, process aliases |
-| `bash_functions.sh` | `mkcd`, `ff`, `extract`, `grepcpp`, `killps`, `notify_done`, … |
+| `bash_functions.sh` | `mkcd`, `ff`, `extract`, `grepcpp`, `killps`, `notify_done`, `tunnel`, … |
 
 ## Install
 
